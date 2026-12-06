@@ -68,7 +68,8 @@
     },
     "527167": {
       "canvas_due": "2026-11-06T01:00:00Z",
-      "status": "open",
+      "previous_status": "open",
+      "status": "missing_from_canvas",
       "task_id": "6hjvQ5HvPfVWF52G"
     },
     "527262": {

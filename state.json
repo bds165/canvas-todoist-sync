@@ -74,12 +74,14 @@
     },
     "527262": {
       "canvas_due": "2026-11-09T20:00:00Z",
-      "status": "open",
+      "previous_status": "open",
+      "status": "missing_from_canvas",
       "task_id": "6hm3jJ28v9QQGMHp"
     },
     "527273": {
       "canvas_due": "2026-11-12T20:00:00Z",
-      "status": "open",
+      "previous_status": "open",
+      "status": "missing_from_canvas",
       "task_id": "6hm3jJ2CpfvmvpfG"
     },
     "528595": {
